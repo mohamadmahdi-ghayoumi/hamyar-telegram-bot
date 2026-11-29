@@ -1,0 +1,15 @@
+# Python 3.13 in a virtual environment.
+# PowerShell:
+#   py -3.13 -m venv .venv
+#   .\.venv\Scripts\Activate.ps1
+#   python -m pip install --upgrade pip
+#   pip install -r requirements.txt
+#   python -m pip install -e .
+#
+# Copy .env.example to .env and fill the required values.
+# Import old history (repeat --chat for more chats):
+#   python -m hamyar_bot import-history --chat @group_username
+#
+# Run the bot for new messages and commands:
+#   python -m hamyar_bot bot
+

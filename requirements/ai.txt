@@ -1,0 +1,4 @@
+# Cloud AI client and the local privacy model.
+openai>=2.0,<3
+transformers>=4.50,<6
+torch>=2.7,<3

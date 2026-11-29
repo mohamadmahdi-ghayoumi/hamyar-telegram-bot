@@ -1,0 +1,7 @@
+SpeechRecognition>=3.10
+av>=11
+openai>=2.0,<3
+
+# Optional, only when GOOGLE_SHEET_ID is configured:
+gspread>=6
+google-auth>=2.20

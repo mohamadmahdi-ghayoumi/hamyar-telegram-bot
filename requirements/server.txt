@@ -1,0 +1,3 @@
+-r core.txt
+-r voice.txt
+-r ai.txt

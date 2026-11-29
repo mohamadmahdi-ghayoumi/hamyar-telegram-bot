@@ -1,0 +1,16 @@
+services:
+  bot:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    environment:
+      HAMYAR_HOME: /app
+      HAMYAR_DATA_DIR: /data
+      MESSAGES_DB_FILE: /data/messages.db
+      TELETHON_SESSION: /data/sessions/telethon_history
+    volumes:
+      - ../data:/data
+      - ../config:/app/config:ro

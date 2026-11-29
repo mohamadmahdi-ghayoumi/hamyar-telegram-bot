@@ -1,0 +1,3 @@
+# Standalone voice mode shares the supported runtime dependencies.
+-r core.txt
+-r voice.txt

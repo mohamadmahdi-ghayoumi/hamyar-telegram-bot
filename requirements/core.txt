@@ -1,0 +1,10 @@
+python-telegram-bot>=22.8,<23
+Telethon>=1.36,<2
+python-dotenv>=1.0,<2
+jdatetime
+python-docx
+matplotlib
+numpy
+arabic-reshaper
+python-bidi
+aiohttp>=3.10

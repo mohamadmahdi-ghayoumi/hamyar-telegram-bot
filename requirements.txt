@@ -1,0 +1,3 @@
+-r requirements/core.txt
+-r requirements/ai.txt
+-r requirements/voice.txt
